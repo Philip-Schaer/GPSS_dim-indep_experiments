@@ -12,7 +12,7 @@ The correspondence between the experiments described in the paper and the Jupyte
 - Heavy-tailed Bayesian logistic regression with barely separable data: `BLR_synth_lin_sep_v2.ipynb`
 
 
-### Recommended Setup for Reproduction
+## Installation Guide / Recommended Setup for Reproduction
 
 **Note**: The following guide presupposes working on a relatively up-to-date linux system.
 
