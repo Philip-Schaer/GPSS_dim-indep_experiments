@@ -11,6 +11,8 @@ The correspondence between the experiments described in the paper and the Jupyte
 - Heavy-tailed Bayesian logistic regression with well-separated data: `BLR_synth_lin_sep_v1.ipynb`
 - Heavy-tailed Bayesian logistic regression with barely separable data: `BLR_synth_lin_sep_v2.ipynb`
 
+The CoverType data set used for the BCLR experiment is due to J. Blackard (1998) (see [https://doi.org/10.24432/C50K5N](https://doi.org/10.24432/C50K5N)). To simplify the reproduction of our results, we provide a copy of the data set in the `data/` directory of this repository. Note that this is done in accordance with the CC BY 4.0 license under which the data was released.
+
 
 ## Installation Guide / Recommended Setup for Reproduction
 
