@@ -1,6 +1,6 @@
 ## Overview
 
-The purpose of this repository is to publish the numerical experiments for the paper **Dimension-independent spectral gap of Gibbsian polar slice sampling** by Rudolf \& Schär (2026). To this end, we provide the implementations of all python-native samplers, various auxiliary scripts for testing, postprocessing and plotting, as well as Jupyter notebooks containing all the experiments described in the paper. To enable running the latter on your own machine, we recommend following the installation guide below.
+The purpose of this repository is to publish the numerical experiments for the paper **Dimension-independent spectral gap of Gibbsian polar slice sampling** by Rudolf \& Schär (2026), available as [arXiv:2612.33243](https://arxiv.org/abs/2612.33243). To this end, we provide the implementations of all python-native samplers, various auxiliary scripts for testing, postprocessing and plotting, as well as Jupyter notebooks containing all the experiments described in the paper. To enable running the latter on your own machine, we recommend following the installation guide below.
 
 Note that the code base provided here is derived from an earlier one that accompanied the paper **Parallel affine transformation tuning of Markov chain Monte Carlo** by Schär, Habeck and Rudolf (2024), see [here](https://github.com/microscopic-image-analysis/patt_mcmc) for the original code base and [here](https://proceedings.mlr.press/v235/schar24a.html) for the paper itself.
 
